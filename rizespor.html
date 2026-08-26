@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çaykur Rizespor - Kurumsal Kimlik (Klon)</title>
+    <style>
+        /* Genel Ayarlar */
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            background-image: url('https://www.transparenttextures.com/patterns/cubes.png');
+        }
+
+        /* Yasal Uyarı Şeridi */
+        .disclaimer-banner {
+            background-color: #ffcc00;
+            color: #333;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            font-size: 14px;
+            z-index: 1000;
+            position: relative;
+        }
+
+        /* Üst Menü (Header) */
+        header {
+            background-color: #001489; /* Reflex Blue */
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 50px;
+            height: 70px;
+        }
+        
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .logo-area img {
+            height: 50px;
+            background: white;
+            border-radius: 50%;
+            padding: 2px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            color: #ddd;
+        }
+
+        .btn-atmacasm {
+            background-color: #DA291C; /* 485 C */
+            color: white;
+            padding: 8px 15px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Ana İçerik Konteyneri */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            min-height: 800px;
+        }
+
+        .page-title {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+
+        /* PDF Görüntüleyici Alanı */
+        .pdf-section-title {
+            text-align: center;
+            color: #001489;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 0 0 20px 0;
+            text-transform: uppercase;
+        }
+
+        .pdf-viewer-container {
+            width: 100%;
+            height: 600px;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: #ebebeb;
+        }
+
+        .pdf-viewer-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Yasal Uyarı Şeridi -->
+    <div class="disclaimer-banner">
+        DİKKAT: Bu web sayfası resmi Çaykur Rizespor web sitesi değildir. Tamamen eğitim ve test amaçlı oluşturulmuş bir taklit (klon) sayfadır.
+    </div>
+
+    <!-- Üst Menü -->
+    <header>
+        <div class="logo-area">
+            <img src="https://www.caykurrizespor.org.tr/Arsiv/Sistem/2025/06/29/Fotograf_1751186872.webp" alt="Rizespor Logo">
+            Çaykur Rizespor
+        </div>
+        <nav>
+            <a href="#">Anasayfa</a>
+            <a href="#">Kulüp</a>
+            <a href="#">Haberler</a>
+            <a href="#">Takımlar</a>
+            <a href="#">Akademi</a>
+            <a href="#">Branşlar</a>
+            <a href="#">İletişim</a>
+            <span>🔍</span>
+            <a href="#" class="btn-atmacasm">ATMACASM</a>
+        </nav>
+    </header>
+
+    <!-- Ana İçerik -->
+    <div class="container">
+        <h1 class="page-title">Kurumsal Kimlik</h1>
+
+        <div class="pdf-section-title">Kurumsal Kimlik PDF Görüntüleyici</div>
+        
+        <!-- PDF Görüntüleyici -->
+        <div class="pdf-viewer-container">
+            <!-- src kısmına github'a yükleyeceğin pdf dosyasının adını yazmalısın -->
+            <iframe src="kurumsal-kimlik-dosyasi.pdf" title="Kurumsal Kimlik PDF">
+                Tarayıcınız PDF görüntülemeyi desteklemiyor. Lütfen dosyayı indirin.
+            </iframe>
+        </div>
+    </div>
+
+</body>
+</html>
